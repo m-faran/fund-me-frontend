@@ -27,7 +27,7 @@ buy-me-coffee/
 
 ```
 
-## ⚙️ How It Works
+## How It Works
 
 1. **Connect**: Users click "Connect Wallet" to authorize the site.
 2. **Input**: The user enters an amount of ETH they wish to donate.
@@ -37,4 +37,7 @@ buy-me-coffee/
 * The `walletClient` prompts the user to sign the transaction.
 
 4. **Confirm**: A transaction hash is generated and displayed to the user.
----
+
+## How It Looks
+
+<img width="1864" height="983" alt="image" src="https://github.com/user-attachments/assets/2c6d7ea5-6888-49ad-95bc-4b579d61c4c7" />
