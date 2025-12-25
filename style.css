@@ -1,0 +1,39 @@
+:root {
+  --bg-color: #FFF9F2;      /* Creamy Off-White */
+  --card-bg: #FFFFFF;       /* Pure White Card */
+  --primary-accent: #744F28; /* Coffee Brown */
+  --secondary-accent: #EBB035; /* Honey Gold */
+  --text-main: #2D2926;     /* Espresso Black */
+  --text-muted: #6B6158;
+  --input-bg: #FCF5EB;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  font-family: 'Georgia', serif; /* A serif font */
+  display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0;
+}
+
+.container {
+  background-color: var(--card-bg);
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(116, 79, 40, 0.1);
+  width: 100%; max-width: 350px; text-align: center;
+  border: 1px solid #EADDCD;
+}
+
+h1 { font-size: 1.6rem; color: var(--primary-accent); margin-bottom: 2rem; }
+label { display: block; font-size: 0.75rem; color: var(--text-muted); margin-bottom: 0.5rem; text-transform: uppercase; font-weight: bold; }
+
+input {
+  width: 100%; padding: 12px; border-radius: 4px; border: 1px solid #D1C4B9;
+  background-color: var(--input-bg); color: var(--text-main); font-size: 1rem; box-sizing: border-box;
+}
+
+button { width: 100%; padding: 14px; border-radius: 4px; border: none; font-weight: 700; cursor: pointer; transition: all 0.2s; margin-bottom: 1rem; }
+
+#connectButton { background: transparent; border: 2px solid var(--primary-accent); color: var(--primary-accent); }
+#fundButton { background-color: var(--primary-accent); color: white; }
+#fundButton:hover { background-color: #5A3D1E; }
